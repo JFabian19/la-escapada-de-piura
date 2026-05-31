@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #0284C7;
+  --color-brand-secondary: #0ea5e9;
+  --color-brand-bg: #F0F9FF;
+  --color-brand-card: #FFFFFF;
+  --color-brand-highlight: #16A34A;
+  
+  --color-text-title: #0C4A6E;
+  --color-text-subtitle: #0369A1;
+  --color-text-body: #475569;
+  --color-text-price: #15803D;
+
+  --font-display: "Montserrat", sans-serif;
+  --font-sans: "Lato", sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: linear-gradient(135deg, #F0F9FF 0%, #E0F2FE 100%);
+  color: var(--color-text-body);
+  min-height: 100vh;
+}
+
+/* Custom Scrollbar for a premium look */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F0F9FF;
+}
+::-webkit-scrollbar-thumb {
+  background: #0ea5e9;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0284C7;
+}
